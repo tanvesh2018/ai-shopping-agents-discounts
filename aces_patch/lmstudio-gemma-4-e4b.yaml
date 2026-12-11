@@ -1,0 +1,8 @@
+# Local model served by LM Studio (OpenAI-compatible API); vision-capable, used in screenshot mode
+engine_type: openai
+model: google/gemma-4-e4b
+display_name: Gemma 4 E4B (LM Studio)
+base_url: http://localhost:1234/v1
+api_key: lm-studio
+temperature: 1.0
+max_new_tokens: 2048
